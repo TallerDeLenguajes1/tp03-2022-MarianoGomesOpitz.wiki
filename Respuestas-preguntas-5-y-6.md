@@ -1,0 +1,7 @@
+### 5)
+Una wiki es un sitio colaborativo donde los usuarios pueden añadir, modificar y borrar contenido.
+El propósito de una wiki es el de crear un espacio donde se puede colaborar escribiendo un texto de un tema en específico y  relacionarlo con otros textos.
+
+### 6)
+La diferencia entre memoria dinámica y estática es que al trabajar con dinámica, ésta te permite reservar los espacios de memoria que el usuario desee utilizar, en tiempo de ejecución del programa; mientras que la estática es decidida por el programa mismo, antes de haber sido ejecutado; en otras palabras, la dinámica sirve cuando el usuario sabe el espacio de memoria que utilizará, y la estática es para un espacio de memoria fijo.
+Por ejemplo, si yo quiero escribir una cadena de caracteres, utilizo una variable auxiliar que tiene una cantidad máxima de caracteres posibles de ingresar, digamos 50 caracteres, por lo tanto se reserva automáticamente 50 bits de memoria, pero la frase que yo ingresé solo tiene 10 caracteres, por lo que utilizo otra cadena que, después de analizar la cantidad de caracteres de la cadena ingresada, reservará el espacio de memoria justo para esos 10 caracteres y le asigno la frase de la cadena auxiliar a esa nueva cadena con el espacio de memoria indicado, y liberando el espacio de memoria de la cadena auxiliar, con la finalidad de no desperdiciar memoria.
